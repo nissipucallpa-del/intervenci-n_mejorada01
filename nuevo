@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan de Intervención Pedagógica - EBA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f7f9fc;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #0066cc;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004080;
+    }
+    h3 {
+      color: #0066cc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #e6f0ff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #004080;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Plan de Intervención Pedagógica en la EBA</h1>
+  <p>Integrando Recursos Digitales: Genially, Canva, Clipchamp</p>
+</header>
+
+<nav>
+  <a href="#intro">Introducción</a>
+  <a href="#justificacion">Justificación</a>
+  <a href="#objetivos">Objetivos</a>
+  <a href="#estrategias">Estrategias</a>
+  <a href="#recursos">Recursos</a>
+  <a href="#sesiones">Sesiones</a>
+  <a href="#evaluacion">Evaluación</a>
+  <a href="#inclusion">Inclusión</a>
+</nav>
+
+<section id="intro">
+  <h2>I. Introducción</h2>
+  <p>Este plan de intervención está diseñado para estudiantes jóvenes y adultos de la EBA, integrando recursos digitales interactivos que promueven el aprendizaje autónomo, significativo e inclusivo.</p>
+</section>
+
+<section id="justificacion">
+  <h2>II. Justificación</h2>
+  <p>La EBA atiende a estudiantes con diversas necesidades y contextos. El uso de plataformas digitales como Genially, Canva y Clipchamp favorece el aprendizaje colaborativo, el desarrollo de competencias digitales y la motivación en el proceso educativo.</p>
+</section>
+
+<section id="objetivos">
+  <h2>III. Objetivos</h2>
+  <h3>General</h3>
+  <p>Promover el aprendizaje autónomo, significativo e inclusivo en estudiantes de la EBA mediante el uso de recursos digitales interactivos.</p>
+  <h3>Específicos</h3>
+  <ul>
+    <li>Desarrollar la comprensión lectora y producción de textos a partir de recursos digitales.</li>
+    <li>Fomentar el aprendizaje colaborativo y la autoevaluación en entornos digitales.</li>
+    <li>Motivar la participación activa y reflexiva de los estudiantes.</li>
+    <li>Fortalecer las competencias digitales básicas.</li>
+  </ul>
+</section>
+
+<section id="estrategias">
+  <h2>IV. Estrategias Pedagógicas</h2>
+  <ul>
+    <li>Aprendizaje significativo</li>
+    <li>Andragogía (enfoque en la experiencia del adulto)</li>
+    <li>Aprendizaje colaborativo</li>
+    <li>Gamificación</li>
+  </ul>
+</section>
+
+<section id="recursos">
+  <h2>V. Recursos Digitales</h2>
+  <ul>
+    <li><strong>Genially:</strong> presentaciones interactivas y juegos educativos.</li>
+    <li><strong>Canva:</strong> creación de infografías y guías visuales.</li>
+    <li><strong>Clipchamp:</strong> edición de videos motivacionales y casos reales.</li>
+    <li><strong>Moodle (opcional):</strong> repositorio y foros de evaluación.</li>
+  </ul>
+</section>
+
+<section id="sesiones">
+  <h2>VI. Plan de Sesiones</h2>
+  <table>
+    <tr>
+      <th>Sesión</th>
+      <th>Tema</th>
+      <th>Estrategia</th>
+      <th>Recurso</th>
+      <th>Actividad</th>
+      <th>Evaluación</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Leer para aprender</td>
+      <td>Activación de saberes previos</td>
+      <td><a href="#">Genially</a></td>
+      <td>Identificar ideas principales de un texto interactivo</td>
+      <td>Lista de cotejo</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Comprendemos mejor en grupo</td>
+      <td>Aprendizaje colaborativo</td>
+      <td><a href="#">Genially + Canva</a></td>
+      <td>Completar un mapa conceptual digital</td>
+      <td>Rúbrica</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Aprendemos con ejemplos</td>
+      <td>Estudio de caso</td>
+      <td><a href="#">Clipchamp</a></td>
+      <td>Análisis de video con preguntas</td>
+      <td>Guía de preguntas</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Gamificamos la lectura</td>
+      <td>Juego interactivo</td>
+      <td><a href="#">Genially</a></td>
+      <td>Juego tipo escape room sobre comprensión</td>
+      <td>Puntos obtenidos</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Construyo mi propio texto</td>
+      <td>Producción de textos</td>
+      <td><a href="#">Canva</a></td>
+      <td>Elaboración de infografía</td>
+      <td>Rúbrica</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Nos evaluamos entre pares</td>
+      <td>Coevaluación</td>
+      <td><a href="#">Moodle / Genially</a></td>
+      <td>Foro con comentarios entre compañeros</td>
+      <td>Rúbrica</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Refuerzo y práctica autónoma</td>
+      <td>Aprendizaje autónomo</td>
+      <td><a href="#">Genially</a></td>
+      <td>Actividades de refuerzo interactivas</td>
+      <td>Autocorrección en línea</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Presentamos y reflexionamos</td>
+      <td>Socialización</td>
+      <td><a href="#">Clipchamp / Genially</a></td>
+      <td>Presentación grupal de producciones</td>
+      <td>Evaluación integral</td>
+    </tr>
+  </table>
+</section>
+
+<section id="evaluacion">
+  <h2>VII. Evaluación</h2>
+  <p><strong>Formativa:</strong> observación, autoevaluación y participación en actividades digitales.</p>
+  <p><strong>Sumativa:</strong> productos digitales evaluados con rúbricas.</p>
+</section>
+
+<section id="inclusion">
+  <h2>VIII. Inclusión</h2>
+  <p>El plan garantiza la inclusión mediante:</p>
+  <ul>
+    <li>Recursos accesibles (texto, audio, imágenes).</li>
+    <li>Adaptación a diferentes ritmos de aprendizaje.</li>
+    <li>Aplicación a contextos reales de los estudiantes.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Plan de Intervención Pedagógica - EBA | Elaborado con fines educativos</p>
+</footer>
+
+</body>
+</html>
